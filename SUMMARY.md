@@ -3,6 +3,7 @@
 * [Chromium/Aluminium OS Study Notes](README.md)
 * [ARSP 开发人员指南](alos_development.md)
 * [ADB 常用指令完整速查手册](adb_commands_guide.md)
+* [ADB CMD 常用指南](adb_cmd.md)
 * [Android Studio User Guide](android_studio_guide.md)
 * [Fastboot Process Guide](AL_Fastboot_process.md)
 * [ALOS Debug Guide](alos_debug_guide.md)
