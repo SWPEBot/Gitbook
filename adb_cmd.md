@@ -15,7 +15,10 @@ adb shell cmd wifi      #管理手机的 Wi-Fi 连接
 
 ### 使用appfunction写入到datastore
 ```bash
-adb shell cmd app_function execute-app-function --package com.google.android.factory.factory --function "com.google.android.factory.factory.ui.appfunctions.CliAppFunctions#updateDeviceData" --parameters '{\"dataJson\":\"{\\\"serials.mlb_serial_number\\\":\\\"TEST_MLB_12345\\\"}\"}'
+adb shell cmd app_function execute-app-function \
+              --package com.google.android.factory.factory \
+              --function "com.google.android.factory.factory.ui.appfunctions.CliAppFunctions#updateDeviceData" \
+              --parameters '{\"dataJson\":\"{\\\"serials.mlb_serial_number\\\":\\\"TEST_MLB_12345\\\"}\"}'
 ```
 ### 使用appfunction移除datastore
 ```bash
