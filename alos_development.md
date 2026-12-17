@@ -4,7 +4,7 @@ icon: bell
 
 # ARSP 开发人员指南
 
-**Aluminum Restricted Source Program
+*Aluminum Restricted Source Program*
 1. 安装必要的插件
 
 ```bash
