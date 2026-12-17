@@ -2,7 +2,7 @@
 icon: bell
 ---
 
-# ARSP 开发人员指南
+# ARSP (Aluminum Restricted Source Program) 开发人员指南
 
 1. 安装必要的插件
 
